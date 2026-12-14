@@ -71,3 +71,4 @@ artifact_id,run_id,time,event,branch,pr,conclusion,host,keel_metric_names,redis_
 16576395720,48888059067,2026-12-11T22:20:37Z,schedule,develop,224,success,Xeon 6975P-C,112,188,108,https://github.com/brandopakel/keel/actions/runs/48888059067
 16638104472,49025572666,2026-12-12T20:59:40Z,schedule,develop,224,success,Xeon 8370C,112,188,108,https://github.com/brandopakel/keel/actions/runs/49025572666
 16694773971,49158635142,2026-12-13T20:17:42Z,schedule,develop,224,success,Xeon 8573C,112,188,108,https://github.com/brandopakel/keel/actions/runs/49158635142
+16822571320,49417934792,2026-12-14T23:18:19Z,schedule,develop,224,success,EPYC 9V74,112,188,108,https://github.com/brandopakel/keel/actions/runs/49417934792
